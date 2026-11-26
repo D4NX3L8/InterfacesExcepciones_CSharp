@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="RetoExcepciones/RetoExcepciones.csproj" />
+  <Project Path="RetoInterfaces/RetoInterfaces.csproj" />
+</Solution>
