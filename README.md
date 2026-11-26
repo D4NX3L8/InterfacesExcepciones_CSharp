@@ -85,25 +85,7 @@ Mensajes exactos exigidos por el enunciado:
 
 ### Salida obtenida
 
-```text
-=== Reto interfaces: IMediaPlayer ===
-
-Pista inicial: Sin pista
-
---- Caso 1: cargar, reproducir y pausar ---
-Pista cargada: Bohemian Rhapsody - Queen
-Reproduciendo: Bohemian Rhapsody - Queen
-Pista en pausa
-Pista actual: Bohemian Rhapsody - Queen
-
---- Caso 2: cambiar de pista, reproducir y detener ---
-Pista cargada: Imagine - John Lennon
-Reproduciendo: Imagine - John Lennon
-Reproducción detenida
-Pista después de Stop(): Sin pista
-
-Fin de la demostración.
-```
+![alt text](image.png)
 
 ## Reto 2 — Excepciones: validación de edad
 
@@ -119,45 +101,7 @@ ejecuta el bloque `finally`.
 | Fuera de rango | `150` | `La edad debe estar entre 0 y 120 años` |
 | Todos | cualquiera | `Proceso de validación finalizado` (bloque `finally`) |
 
-Comandos usados para evidenciar los tres escenarios:
-
-```bash
-printf '25\n'  | dotnet run --project RetoExcepciones/RetoExcepciones.csproj --no-build
-printf 'abc\n' | dotnet run --project RetoExcepciones/RetoExcepciones.csproj --no-build
-printf '150\n' | dotnet run --project RetoExcepciones/RetoExcepciones.csproj --no-build
-```
-
 ### Salidas obtenidas
 
-```text
-=== Reto excepciones: validación de edad ===
-Ingrese su edad: Edad válida: 25 años
-Proceso de validación finalizado
-```
+![alt text](image-1.png)
 
-```text
-=== Reto excepciones: validación de edad ===
-Ingrese su edad: Error: Debes introducir un número válido
-Proceso de validación finalizado
-```
-
-```text
-=== Reto excepciones: validación de edad ===
-Ingrese su edad: La edad debe estar entre 0 y 120 años
-Proceso de validación finalizado
-```
-
-## Entrega en GitHub
-
-1. Crear un repositorio vacío en GitHub (por ejemplo `InterfacesExcepciones_CSharp`).
-2. Desde esta carpeta, conectarlo y subir el código:
-
-```bash
-git remote add origin https://github.com/D4NX3L8/InterfacesExcepciones_CSharp.git
-git branch -M main
-git push -u origin main
-```
-
-3. Copiar el enlace del repositorio y publicarlo en la actividad del LMS.
-4. Repasar los materiales de **Interfaces** y **Excepciones** para la prueba de conocimiento
-   de la siguiente sesión.
